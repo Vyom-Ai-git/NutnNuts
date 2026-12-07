@@ -8,7 +8,7 @@ import seeds from "@/assets/seeds.jpg";
 import snacks from "@/assets/snacks.jpg";
 import packaging from "@/assets/packaging.jpg";
 import lifestyle from "@/assets/lifestyle.jpg";
-import storefront from "@/assets/storefront.jpg.asset.json";
+import storefront from "@/assets/storefront.jpg";
 
 export const images = { hero, cashews, almonds, pistachios, dates, raisins, seeds, snacks, packaging, lifestyle, storefront: storefront.url };
 
