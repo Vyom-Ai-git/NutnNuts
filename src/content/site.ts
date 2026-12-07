@@ -12,7 +12,7 @@ import storefront from "@/assets/storefront.jpg";
 
 export const images = { hero, cashews, almonds, pistachios, dates, raisins, seeds, snacks, packaging, lifestyle, storefront };
 
-export const SITE_URL = "https://www.nutnnuts.in";
+export const SITE_URL = "https://nutnnuts.com";
 
 export const business = {
   name: "Nut-N-Nuts",
@@ -25,7 +25,7 @@ export const business = {
   maps: "https://share.google/mQ1Sdc3HtZGaX6jHI",
   // Interactive embed resolves the same business listing by name + locality.
   mapEmbed: "https://www.google.com/maps?q=Nut-N-Nuts%2C%20Ambalamukku%2C%20Thazhava%2C%20Kollam%2C%20Kerala&z=16&output=embed",
-  website: "www.nutnnuts.in",
+  website: "nutnnuts.com",
   instagram: "https://www.instagram.com/p/DcwDUB7Tz9K/",
 };
 

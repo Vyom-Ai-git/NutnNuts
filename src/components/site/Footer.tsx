@@ -42,7 +42,7 @@ export function Footer() {
         </div>
         <div className="mt-16 flex flex-col gap-3 border-t border-primary-foreground/15 pt-6 text-xs text-primary-foreground/55 sm:flex-row sm:justify-between">
           <p>© {new Date().getFullYear()} Nut-N-Nuts. All rights reserved.</p>
-          <p>Thazhava, Kollam, Kerala · www.nutnnuts.in</p>
+          <p>Thazhava, Kollam, Kerala · nutnnuts.com</p>
         </div>
       </div>
     </footer>

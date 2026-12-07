@@ -58,7 +58,7 @@ nutsnuts3@gmail.com
 
 Website:
 
-www.nutnnuts.in
+nutnnuts.com
 
 Google Maps Reference:
 
@@ -1140,7 +1140,7 @@ Implement:
 
 Use:
 
-https://www.nutnnuts.in
+https://nutnnuts.com
 
 Do not fabricate reviews, certifications or ratings in structured data.
 
@@ -1298,17 +1298,9 @@ Create a memorable digital brand experience for NUT-N-NUTS.
 
 Begin implementing the complete website now.
 
-This project was built with [Lovable](https://lovable.dev).
+## Live website
 
-**Live app**: https://nut-n-nourish-naturally.lovable.app
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/cba80577-494b-432d-ad85-0bc2577e9176).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+https://nutnnuts.com
 
 ## Development
 
