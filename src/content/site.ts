@@ -10,7 +10,7 @@ import packaging from "@/assets/packaging.jpg";
 import lifestyle from "@/assets/lifestyle.jpg";
 import storefront from "@/assets/storefront.jpg";
 
-export const images = { hero, cashews, almonds, pistachios, dates, raisins, seeds, snacks, packaging, lifestyle, storefront: storefront.url };
+export const images = { hero, cashews, almonds, pistachios, dates, raisins, seeds, snacks, packaging, lifestyle, storefront };
 
 export const SITE_URL = "https://www.nutnnuts.in";
 
